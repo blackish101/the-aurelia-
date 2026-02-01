@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Aurelia – Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Video background – place this FIRST after <body> -->
+    <div class="bg-video">
+      <video autoplay loop muted playsinline>
+        <source src="videos/background.mp4" type="video/mp4" />
+      </video>
+    </div>
+    
+    <!-- Header -->
+    <header>
+      <!-- Glowing logo circle – top-left corner -->
+      <div class="logo-glow-circle">
+        <div class="logo-text">THE AURELIA</div>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <!-- Nav bar – top-right corner -->
+      <div class="nav-container">
+        <div class="nav-inner">
+         
+          <a href="homepage.html" class="nav-link">HOME</a>
+          <a href="rooms.html" class="nav-link">ROOMS</a>
+          <a href="services.html" class="nav-link active">SERVICES</a>
+          <a href="booking.html" class="nav-link">BOOKING</a>
+          <a href="about.html" class="nav-link">ABOUT</a>
+          <a href="reviews.html" class="nav-link">REVIEWS</a>
+          <a href="gallery.html" class="nav-link">GALLERY</a>
+          <a href="contact.html" class="nav-link home-badge">CONTACT</a>
+         
+        </div>
+      </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="contact-container">
+        <!-- Badge above title -->
+        <div class="contact-badge">
+          <span class="badge-icon">📡</span>
+          <span>COMMUNICATION PORTAL OPEN</span>
+        </div>
+
+        <!-- Main title -->
+        <h1 class="contact-title">Neural Feedback</h1>
+
+        <!-- Grey description -->
+        <p class="contact-desc">
+          Synchronize your thoughts with our core consciousness. Our concierge
+          is<br />
+          standing by.
+        </p>
+
+        <!-- Contact boxes grid -->
+        <div class="contact-grid">
+          <!-- Left: 3 small boxes -->
+          <div class="small-contact-boxes">
+            <!-- Box 1 -->
+            <div class="small-box">
+              <div class="small-icon">📍</div>
+              <h3 class="small-title">Location</h3>
+              <p class="small-text">
+                Sector 01: Azure Bay Gateway<br />
+                123 Coastal Boulevard, CA 92108
+              </p>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="small-box">
+              <div class="small-icon">📞</div>
+              <h3 class="small-title">Neural Link</h3>
+              <p class="small-text">
+                Voice: +1 (555) 123-4567<br />
+                Satellite: 088-293-AURELIA
+              </p>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="small-box">
+              <div class="small-icon">✉</div>
+              <h3 class="small-title">Digital Stream</h3>
+              <p class="small-text">
+                concierge@theaurelia.com<br />
+                sync@theaurelia.com
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Bigger contact form box -->
+          <div class="big-contact-box">
+            <form id="contactForm" action="#" method="POST" novalidate>
+              <div class="form-field">
+                <label for="userName">Full Identity Name</label>
+                <input
+                  type="text"
+                  name="userName"
+                  id="userName"
+                  placeholder="Enter full name"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="userEmail">Neural Mail Address</label>
+                <input
+                  type="email"
+                  id="userEmail"
+                  name="userEmail"
+                  placeholder="your@resonance.com"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="userMessage">Your Transmission Message</label>
+                <textarea
+                  id="userMessage"
+                  name="userMessage"
+                  placeholder="Share your resonance..."
+                ></textarea>
+              </div>
+
+              <!-- Button with futuristic hover & click effect -->
+              <button type="submit" class="contact-btn">
+                INITIATE TRANSMISSION
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solid professional footer -->
+    <footer class="solid-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h3 class="footer-logo">THE AURELIA</h3>
+          <p class="footer-tag">
+            Neo-futuristic sanctuary of silence and light
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Contact Us</a>
+        </div>
+
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Instagram">Instagram</a>
+          <a href="#" class="social-icon" aria-label="X">X</a>
+          <a href="#" class="social-icon" aria-label="Facebook">Facebook</a>
+        </div>
+
+        <div class="footer-copyright">
+          <p>&copy; 2026 The Aurelia. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

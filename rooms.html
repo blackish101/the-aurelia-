@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Aurelia – Sanctuary Domains</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Video background – place this FIRST after <body> -->
+  <div class="bg-video">
+    <video autoplay loop muted playsinline>
+      <source src="videos/background.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <!-- Glowing logo circle – top-left corner -->
+  <div class="logo-glow-circle">
+    <div class="logo-text">THE AURELIA</div>
+    <div class="stars">★★★★★</div>
+  </div>
+
+  <!-- Nav bar – top-right corner -->
+  <div class="nav-container">
+    <div class="nav-inner">
+    
+      <a href="homepage.html" class="nav-link">HOME</a>
+      <a href="rooms.html" class="nav-link home-badge">ROOMS</a>
+      <a href="services.html" class="nav-link active">SERVICES</a>
+      <a href="booking.html" class="nav-link">BOOKING</a>
+      <a href="about.html" class="nav-link">ABOUT</a>
+      <a href="reviews.html" class="nav-link">REVIEWS</a>
+      <a href="gallery.html" class="nav-link">GALLERY</a>
+      <a href="contact.html" class="nav-link">CONTACT</a>
+     
+    </div>
+  </div>
+
+  </header>
+
+  <!-- Sanctuary Domains Section -->
+  <section class="sanctuary-section">
+    <div class="sanctuary-content">
+      <div class="sanctuary-title-wrapper">
+
+        <!-- Small "CORE INFRASTRUCTURE" box -->
+    <div class="roomsbox-label">Private Domain Selector Active</div>
+
+ <h1 class="sanctuary-title">Sanctuary Domains</h1>
+</div>
+      <p class="sanctuary-desc">
+        Select a molecularly tuned environment optimized for your specific<br>
+        consciousness parameters.
+      </p>
+
+      <div class="rooms-grid">
+        <!-- Card 1 -->
+        <div class="domain-card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="images/room1.jpg" alt="Void Sanctuary">
+              <div class="overlay">
+                <div class="domain-label">DOMAIN-01</div>
+                <h3 class="domain-name">Void Sanctuary</h3>
+                <p class="domain-energy">ENERGY / NIGHT</p>
+                <p class="domain-price">$850</p>
+                <p class="domain-desc-front">COMPLETE SENSORY ISOLATION AND DIGITAL DETOX.</p>
+                <div class="domain-icons">
+                  <span>⚡</span><span>🔒</span><span>🌙</span>
+                </div>
+                <a href="#" class="sync-link">SYNC DETAILS →</a>
+              </div>
+            </div>
+
+            <div class="card-back">
+              <div class="back-overlay">
+                <h4>System.Specs</h4>
+                <p>"The Void Sanctuary uses zero-gravity bed technology and custom atmospheric composition to induce immediate deep-state meditation."</p>
+                <div class="tech-tags">
+                  <span>ZERO-G</span>
+                  <span>ATMO-SYNC</span>
+                  <span>SHIELD PRO</span>
+                </div>
+                <a href="#" class="init-btn">INITIALIZE STAY</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="domain-card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="images/room2.jpg" alt="Apex Domain">
+              <div class="overlay">
+                <div class="domain-label">DOMAIN-02</div>
+                <h3 class="domain-name">Apex Domain</h3>
+                <p class="domain-energy">ENERGY / NIGHT</p>
+                <p class="domain-price">$550</p>
+                <p class="domain-desc-front">THE PEAK OF OUR ARCHITECTURAL EVOLUTION.</p>
+                <div class="domain-icons">
+                  <span>⚡</span><span>🔒</span><span>🌙</span>
+                </div>
+                <a href="#" class="sync-link">SYNC DETAILS →</a>
+              </div>
+            </div>
+
+            <div class="card-back">
+              <div class="back-overlay">
+                <h4>System.Specs</h4>
+                <p>"Our most advanced living system. Includes a private synthesis lab, dedicated neural concierge, and unlimited energy resonance."</p>
+                <div class="tech-tags">
+                  <span>APEX AI</span>
+                  <span>BIO-MESH</span>
+                  <span>FULL QUANTUM</span>
+                </div>
+                <a href="#" class="init-btn">INITIALIZE STAY</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="domain-card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="images/room3.jpg" alt="Celestial Suite">
+              <div class="overlay">
+                <div class="domain-label">DOMAIN-03</div>
+                <h3 class="domain-name">Celestial Suite</h3>
+                <p class="domain-energy">ENERGY / NIGHT</p>
+                <p class="domain-price">$350</p>
+                <p class="domain-desc-front">MOLECULARLY TUNED FOR CIRCADIAN RHYTHM ALIGNMENT.</p>
+                <div class="domain-icons">
+                  <span>⚡</span><span>🔒</span><span>🌙</span>
+                </div>
+                <a href="#" class="sync-link">SYNC DETAILS →</a>
+              </div>
+            </div>
+
+            <div class="card-back">
+              <div class="back-overlay">
+                <h4>System.Specs</h4>
+                <p>"Our entry-level sanctuary features smart-glass walls and neural-sync bed systems that adapt to your body's specific biological signature."</p>
+                <div class="tech-tags">
+                  <span>NEURAL SYNC</span>
+                  <span>SMART GLASS</span>
+                  <span>HEPA-9 FILTER</span>
+                </div>
+                <a href="#" class="init-btn">INITIALIZE STAY</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="domain-card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="images/room4.jpg" alt="Ocean Horizon">
+              <div class="overlay">
+                <div class="domain-label">DOMAIN-04</div>
+                <h3 class="domain-name">Ocean Horizon</h3>
+                <p class="domain-energy">ENERGY / NIGHT</p>
+                <p class="domain-price">$150</p>
+                <p class="domain-desc-front">DEEP SEA FREQUENCIES FOR RESTORATIVE SLEEP.</p>
+                <div class="domain-icons">
+                  <span>⚡</span><span>🔒</span><span>🌙</span>
+                </div>
+                <a href="#" class="sync-link">SYNC DETAILS →</a>
+              </div>
+            </div>
+
+            <div class="card-back">
+              <div class="back-overlay">
+                <h4>System.Specs</h4>
+                <p>"Integrated with our hydro-sphere network, this domain provides panoramic ocean views and phase-canceling acoustic shielding."</p>
+                <div class="tech-tags">
+                  <span>PHASE CANCEL</span>
+                  <span>HYDRO SYNC</span>
+                  <span>UVC PURE</span>
+                </div>
+                <a href="#" class="init-btn">INITIALIZE STAY</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<!-- Custom Domain Request Section -->
+<div class="custom-domain-box">
+  <h2 class="custom-title">Need a custom domain?</h2>
+  <p class="custom-desc">
+    Our neural architects can synthesize a private environment tailored to your exact<br>
+    biological and aesthetic preferences.
+  </p>
+  <a href="#" class="custom-btn">REQUEST NEURAL SYNTHESIS</a>
+</div>
+
+  </section>
+
+
+    <!-- Solid professional footer -->
+  <footer class="solid-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3 class="footer-logo">THE AURELIA</h3>
+        <p class="footer-tag">Neo-futuristic sanctuary of silence and light</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Contact Us</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="#" class="social-icon" aria-label="Instagram">Instagram</a>
+        <a href="#" class="social-icon" aria-label="X">X</a>
+        <a href="#" class="social-icon" aria-label="Facebook">Facebook</a>
+      </div>
+
+      <div class="footer-copyright">
+        <p>&copy; 2026 The Aurelia. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Aurelia – Visual Chronicles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- Video background – place this FIRST after <body> -->
+  <div class="bg-video">
+    <video autoplay loop muted playsinline>
+      <source src="videos/background.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Header (same as other pages) -->
+  <header>
+    <!-- Glowing logo circle – top-left corner -->
+  <div class="logo-glow-circle">
+    <div class="logo-text">THE AURELIA</div>
+    <div class="stars">★★★★★</div>
+  </div>
+
+  <!-- Nav bar – top-right corner -->
+  <div class="nav-container">
+    <div class="nav-inner">
+     
+      <a href="homepage.html" class="nav-link">HOME</a>
+      <a href="rooms.html" class="nav-link ">ROOMS</a>
+      <a href="services.html" class="nav-link active">SERVICES</a>
+      <a href="booking.html" class="nav-link">BOOKING</a>
+      <a href="about.html" class="nav-link">ABOUT</a>
+      <a href="reviews.html" class="nav-link">REVIEWS</a>
+      <a href="gallery.html" class="nav-link home-badge">GALLERY</a>
+      <a href="contact.html" class="nav-link ">CONTACT</a>
+     
+    </div>
+  </div>
+
+  </header>
+
+  <!-- Gallery Section -->
+  <section class="gallery-section">
+    <div class="gallery-container">
+      <!-- Badge -->
+      <div class="gallery-badge">
+        <span class="badge-icon">↑</span>
+        <span>VISUAL STREAM SYNCHRONIZED</span>
+      </div>
+
+      <!-- Title -->
+      <h1 class="gallery-title">Visual Chronicles</h1>
+
+      <!-- Grey description -->
+      <p class="gallery-desc">
+        An immersive exploration of our morphological domains and architectural evolution.
+      </p>
+
+      <!-- Carousel -->
+      <div class="gallery-carousel">
+        <!-- Radio buttons for slides (hidden) -->
+        <input type="radio" name="slide" id="slide1" checked>
+        <input type="radio" name="slide" id="slide2">
+        <input type="radio" name="slide" id="slide3">
+        <input type="radio" name="slide" id="slide4">
+        <input type="radio" name="slide" id="slide5">
+        <input type="radio" name="slide" id="slide6">
+        <input type="radio" name="slide" id="slide7">
+        <input type="radio" name="slide" id="slide8">
+        <input type="radio" name="slide" id="slide9">
+        <input type="radio" name="slide" id="slide10">
+
+        <!-- Inner slides wrapper -->
+        <div class="carousel-inner">
+          <!-- Slide 1 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/im3.jpg" alt="Luxury Hotel Lobby">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">SOCIAL 01</span>
+              <h3 class="slide-title">Aether Lounge</h3>
+              <p class="slide-quote">
+                "A morphological social hub where light and architecture converge to facilitate deep neural relaxation."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/room1.jpg" alt="Orbital Hotel Lounge">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">SPACE 02</span>
+              <h3 class="slide-title">Orbital Lounge</h3>
+              <p class="slide-quote">
+                "A sustainable space lounge where visitors relax in zero-gravity comfort with stellar views."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/im6.jpg" alt="3D-Printed Hotel Interior">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">DESIGN 03</span>
+              <h3 class="slide-title">Cosmico Suite</h3>
+              <p class="slide-quote">
+                "Innovative 3D-printed interiors blending desert aesthetics with futuristic luxury."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/serv2.jpg" alt="High-Tech Hotel Atrium">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">TECH 04</span>
+              <h3 class="slide-title">Atrium Hub</h3>
+              <p class="slide-quote">
+                "A high-tech atrium fusing modern design with innovative lighting systems."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/room2.jpg" alt="Futuristic Bedroom">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">ROOM 05</span>
+              <h3 class="slide-title">Stellar Bedroom</h3>
+              <p class="slide-quote">
+                "Futuristic bedroom design with cosmic views and advanced comfort tech."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 6 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/room3.jpg" alt="Space Hotel Lounge">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">LOUNGE 06</span>
+              <h3 class="slide-title">Starry Lounge</h3>
+              <p class="slide-quote">
+                "Modern space lounge with panoramic starry views and cozy seating."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 7 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/img4.jpg" alt="Futuristic Hotel Innovation">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">INNO 07</span>
+              <h3 class="slide-title">Wit Innovation</h3>
+              <p class="slide-quote">
+                "Cutting-edge hotel features blending technology and luxury comfort."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 8 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/img2.jpg" alt="Future Interior">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">FUTURE 08</span>
+              <h3 class="slide-title">Tech Interior</h3>
+              <p class="slide-quote">
+                "Futuristic hotel interior with advanced tech and sleek design."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 9 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/img8.jpg" alt="Spaceship Bedroom">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">SPACE 09</span>
+              <h3 class="slide-title">Cosmic Bedroom</h3>
+              <p class="slide-quote">
+                "Spaceship-inspired bedroom with outer space views from porthole."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+
+          <!-- Slide 10 -->
+          <div class="carousel-slide">
+            <div class="slide-image">
+              <img src="images/img8.jpg" alt="3D Printed Interior">
+            </div>
+            <div class="slide-text">
+              <span class="slide-label">PRINT 10</span>
+              <h3 class="slide-title">Printed Domain</h3>
+              <p class="slide-quote">
+                "3D-printed hotel interior blending innovation and desert aesthetics."
+              </p>
+              <button class="slide-button">SCAN METADATA...</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Previous buttons -->
+        <label for="slide10" class="prev" style="--i:1">◀</label>
+        <label for="slide1" class="prev" style="--i:2">◀</label>
+        <label for="slide2" class="prev" style="--i:3">◀</label>
+        <label for="slide3" class="prev" style="--i:4">◀</label>
+        <label for="slide4" class="prev" style="--i:5">◀</label>
+        <label for="slide5" class="prev" style="--i:6">◀</label>
+        <label for="slide6" class="prev" style="--i:7">◀</label>
+        <label for="slide7" class="prev" style="--i:8">◀</label>
+        <label for="slide8" class="prev" style="--i:9">◀</label>
+        <label for="slide9" class="prev" style="--i:10">◀</label>
+
+        <!-- Next buttons -->
+        <label for="slide2" class="next" style="--i:1">▶</label>
+        <label for="slide3" class="next" style="--i:2">▶</label>
+        <label for="slide4" class="next" style="--i:3">▶</label>
+        <label for="slide5" class="next" style="--i:4">▶</label>
+        <label for="slide6" class="next" style="--i:5">▶</label>
+        <label for="slide7" class="next" style="--i:6">▶</label>
+        <label for="slide8" class="next" style="--i:7">▶</label>
+        <label for="slide9" class="next" style="--i:8">▶</label>
+        <label for="slide10" class="next" style="--i:9">▶</label>
+        <label for="slide1" class="next" style="--i:10">▶</label>
+
+        <!-- Pagination dots -->
+        <div class="pagination-dots">
+          <label for="slide1" class="dot"></label>
+          <label for="slide2" class="dot"></label>
+          <label for="slide3" class="dot"></label>
+          <label for="slide4" class="dot"></label>
+          <label for="slide5" class="dot"></label>
+          <label for="slide6" class="dot"></label>
+          <label for="slide7" class="dot"></label>
+          <label for="slide8" class="dot"></label>
+          <label for="slide9" class="dot"></label>
+          <label for="slide10" class="dot"></label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Solid professional footer -->
+  <footer class="solid-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3 class="footer-logo">THE AURELIA</h3>
+        <p class="footer-tag">Neo-futuristic sanctuary of silence and light</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Contact Us</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="#" class="social-icon" aria-label="Instagram">Instagram</a>
+        <a href="#" class="social-icon" aria-label="X">X</a>
+        <a href="#" class="social-icon" aria-label="Facebook">Facebook</a>
+      </div>
+
+      <div class="footer-copyright">
+        <p>&copy; 2026 The Aurelia. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body>
+</html>

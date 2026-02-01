@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Aurelia – Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Video background – place this FIRST after <body> -->
+  <div class="bg-video">
+    <video autoplay loop muted playsinline>
+      <source src="videos/background.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Header -->
+  <!-- Glowing logo circle – top-left corner -->
+  <div class="logo-glow-circle">
+    <div class="logo-text">THE AURELIA</div>
+    <div class="stars">★★★★★</div>
+  </div>
+
+  <!-- Nav bar – top-right corner -->
+  <div class="nav-container">
+    <div class="nav-inner">
+    
+      <a href="homepage.html" class="nav-link ">HOME</a>
+      <a href="rooms.html" class="nav-link">ROOMS</a>
+      <a href="services.html" class="nav-link home-badge">SERVICES</a>
+      <a href="booking.html" class="nav-link">BOOKING</a>
+      <a href="about.html" class="nav-link">ABOUT</a>
+      <a href="reviews.html" class="nav-link">REVIEWS</a>
+      <a href="gallery.html" class="nav-link">GALLERY</a>
+      <a href="contact.html" class="nav-link">CONTACT</a>
+     
+    </div>
+  </div>
+
+  <!-- Advanced Amenities Section -->
+<section class="amenities-section">
+  <div class="amenities-container">
+    <!-- Small "CORE INFRASTRUCTURE" box -->
+    <div class="core-label">CORE INFRASTRUCTURE</div>
+
+    <!-- Main title -->
+    <h1 class="amenities-title">Advanced Amenities</h1>
+
+    <!-- Intro text under title -->
+    <p class="amenities-intro">
+      Experience the next generation of hospitality where cutting-edge technology serves your<br>
+      ultimate comfort.
+    </p>
+
+    <!-- Service 1: Image LEFT, text RIGHT -->
+    <div class="amenity-row">
+      <div class="amenity-image">
+        <img src="images/serv1 (1).jpg" alt="Quantum Wi-Fi">
+      </div>
+      <div class="amenity-info">
+        <div class="system-badge">
+          <span class="wifi-icon">📡</span>
+          <span>SYSTEM: QUANTUM</span>
+        </div>
+        <h2 class="feature-title">Quantum Wi-Fi</h2>
+        <p class="feature-quote">
+          "Instantaneous 10Gbps connectivity across the entire resort domain."
+        </p>
+        <p class="feature-desc">
+          Our proprietary neural network mesh ensures zero-latency connection even at the edge of the property.
+        </p>
+        <div class="feature-tags">
+          <span>AI Integrated</span>
+          <span>Secure Protocol</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 2: Image RIGHT, text LEFT -->
+    <div class="amenity-row reverse">
+      <div class="amenity-info">
+        <div class="system-badge">
+          <span class="energy-icon">⚡</span>
+          <span>SYSTEM: NEURO-SYNC</span>
+        </div>
+        <h2 class="feature-title">Neural Sleep Pod</h2>
+        <p class="feature-quote">
+          "Brainwave-optimized sleep cycles in zero-gravity environment."
+        </p>
+        <p class="feature-desc">
+          Personalized REM enhancement and circadian realignment through adaptive neural fields.
+        </p>
+        <div class="feature-tags">
+          <span>Zero-G</span>
+          <span>Brainwave Sync</span>
+        </div>
+      </div>
+      <div class="amenity-image">
+        <img src="images/serv2.jpg" alt="Neural Sleep Pod">
+      </div>
+    </div>
+
+    <!-- Service 3: Image LEFT, text RIGHT -->
+    <div class="amenity-row">
+      <div class="amenity-image">
+        <img src="images/serv3.jpg" alt="Hydro-Sphere">
+      </div>
+      <div class="amenity-info">
+        <div class="system-badge">
+          <span class="hydro-icon">🌊</span>
+          <span>SYSTEM: HYDRO-SPHERE</span>
+        </div>
+        <h2 class="feature-title">Hydro-Sphere Therapy</h2>
+        <p class="feature-quote">
+          "Full-body immersion in adaptive mineral water at 34.8°C."
+        </p>
+        <p class="feature-desc">
+          Molecular frequency tuning and micro-current stimulation for cellular regeneration.
+        </p>
+        <div class="feature-tags">
+          <span>Mineral Resonance</span>
+          <span>Micro-Current</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 4: Image RIGHT, text LEFT -->
+    <div class="amenity-row reverse">
+      <div class="amenity-info">
+        <div class="system-badge">
+          <span class="bio-icon">🌿</span>
+          <span>SYSTEM: BIO-SYNC</span>
+        </div>
+        <h2 class="feature-title">Bio-Sync Regeneration</h2>
+        <p class="feature-quote">
+          "Real-time biometric harmonization and tissue-level repair."
+        </p>
+        <p class="feature-desc">
+          Non-invasive stem-cell activation through resonant field modulation.
+        </p>
+        <div class="feature-tags">
+          <span>Biometric Harmony</span>
+          <span>Stem Resonance</span>
+        </div>
+      </div>
+      <div class="amenity-image">
+        <img src="images/serv4.jpg" alt="Bio-Sync">
+      </div>
+    </div>
+
+    <!-- Service 5: Image LEFT, text RIGHT -->
+    <div class="amenity-row">
+      <div class="amenity-image">
+        <img src="images/serv5.jpg" alt="Void Port">
+      </div>
+      <div class="amenity-info">
+        <div class="system-badge">
+          <span class="void-icon">✈</span>
+          <span>SYSTEM: VOID-PORT</span>
+        </div>
+        <h2 class="feature-title">Void Port Gateway</h2>
+        <p class="feature-quote">
+          "Seamless dimensional transition chamber with full sensory decoupling."
+        </p>
+        <p class="feature-desc">
+          Complete environmental isolation for consciousness expansion protocols.
+        </p>
+        <div class="feature-tags">
+          <span>Sensory Decouple</span>
+          <span>Phase Transition</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- Custom Domain Request – placed under all services -->
+<div class="custom-domain-box">
+  <h2 class="custom-title">Upgrade Your Domain?</h2>
+  <p class="custom-desc">
+   All amenities are synchronized with your personal Aurelia Node. Experience the pinnacle of integrated living.
+  </p>
+  <a href="booking.html" class="custom-btn"> INITIALIZE STAY </a>
+</div>
+
+</section>
+
+  <!-- Solid professional footer -->
+  <footer class="solid-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3 class="footer-logo">THE AURELIA</h3>
+        <p class="footer-tag">Neo-futuristic sanctuary of silence and light</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Contact Us</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="#" class="social-icon" aria-label="Instagram">Instagram</a>
+        <a href="#" class="social-icon" aria-label="X">X</a>
+        <a href="#" class="social-icon" aria-label="Facebook">Facebook</a>
+      </div>
+
+      <div class="footer-copyright">
+        <p>&copy; 2026 The Aurelia. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
